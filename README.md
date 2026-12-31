@@ -15,9 +15,9 @@ KastKore makes wallpapers, themes, desktop software and just cool stuff under ou
 </tr>
 </table>
 
-<img src="img/kaleidoscope.jpg" width="100%" alt="Kaleidoscope by Omakore">
+<a href="https://kaleidoscope.omakore.org"><img src="img/kaleidoscope.jpg" width="100%" alt="Kaleidoscope by Omakore"></a>
 
-**Kaleidoscope**, our own wallpapers, themes and icons, cut for every screen. Coming soon.
+**[Kaleidoscope](https://kaleidoscope.omakore.org)**, 158 of our own wallpapers in 16 sets, cut for every screen from a phone to an ultrawide.
 
 ### Themes for Omarchy
 
