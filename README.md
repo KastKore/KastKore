@@ -1,19 +1,23 @@
 <a href="https://kastkore.com"><img src="img/kastkore.png" width="100%" alt="KastKore. Code From the Kore."></a>
 
-KastKore makes wallpapers, themes and desktop software under our own brand, **Omakore**. We also run **1UP Radio** and are home to the music and artwork of **Billy Legal**.
+KastKore makes wallpapers, themes, desktop software and just cool stuff under our own brand, **Omakore**. We are home to the music and artwork of **Billy Legal**, and we run **1UP Radio**.
 
 <table>
 <tr>
 <td width="33%"><a href="https://omakore.org"><img src="img/omakore.jpg" alt="Omakore"></a></td>
-<td width="33%"><a href="https://1upradio.com"><img src="img/1upradio.jpg" alt="1UP Radio"></a></td>
 <td width="33%"><a href="https://billylegal.com"><img src="img/billylegal.jpg" alt="Billy Legal"></a></td>
+<td width="33%"><a href="https://1upradio.com"><img src="img/1upradio.jpg" alt="1UP Radio"></a></td>
 </tr>
 <tr>
-<td valign="top"><b><a href="https://omakore.org">Omakore</a></b><br>Wallpapers, themes and software for your desk.</td>
-<td valign="top"><b><a href="https://1upradio.com">1UP Radio</a></b><br>Free internet radio from Toronto. No sign-up.</td>
+<td valign="top"><b><a href="https://omakore.org">Omakore</a></b><br>Wallpapers, themes, desktop software and just cool stuff.</td>
 <td valign="top"><b><a href="https://billylegal.com">Billy Legal</a></b><br>The music and the artwork.</td>
+<td valign="top"><b><a href="https://1upradio.com">1UP Radio</a></b><br>Free internet radio from Toronto. No sign-up.</td>
 </tr>
 </table>
+
+<img src="img/kaleidoscope.jpg" width="100%" alt="Kaleidoscope by Omakore">
+
+**Kaleidoscope**, our own wallpapers, themes and icons, cut for every screen. Coming soon.
 
 ### Themes for Omarchy
 
@@ -28,7 +32,7 @@ omarchy theme install https://github.com/KastKore/omarchy-heroes-of-the-kore-the
 ### Follow us
 
 **Omakore:** [X](https://x.com/omakorehq) · [Instagram](https://www.instagram.com/omakorehq)<br>
-**1UP Radio:** [Instagram](https://www.instagram.com/1upradio) · [X](https://x.com/KeepTheVolumeUp)<br>
-**Billy Legal:** [YouTube](https://www.youtube.com/@billylegal) · [Spotify](https://open.spotify.com/artist/0hrBaKHfPnEGXWk1XTaCzs) · [Instagram](https://www.instagram.com/billylegal) · [X](https://x.com/billylegal) · [TikTok](https://www.tiktok.com/@billylegalthegreat)
+**Billy Legal:** [YouTube](https://www.youtube.com/@billylegal) · [Spotify](https://open.spotify.com/artist/0hrBaKHfPnEGXWk1XTaCzs) · [Instagram](https://www.instagram.com/billylegal) · [X](https://x.com/billylegal) · [TikTok](https://www.tiktok.com/@billylegalthegreat)<br>
+**1UP Radio:** [Instagram](https://www.instagram.com/1upradio) · [X](https://x.com/KeepTheVolumeUp)
 
 <sub>Omakore is our own brand, made by KastKore. It is not part of Omarchy.</sub>
