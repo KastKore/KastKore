@@ -17,13 +17,13 @@ KastKore makes wallpapers, themes, desktop software and just cool stuff under ou
 
 <a href="https://kaleidoscope.omakore.org"><img src="img/kaleidoscope.jpg" width="100%" alt="Kaleidoscope by Omakore"></a>
 
-**[Kaleidoscope](https://kaleidoscope.omakore.org)**, 158 of our own wallpapers in 16 sets, cut for every screen from a phone to an ultrawide.
+**[Kaleidoscope](https://kaleidoscope.omakore.org)**, 164 of our own wallpapers in 17 sets, cut for every screen from a phone to an ultrawide.
 
 ### Themes for Omarchy
 
 <a href="https://github.com/KastKore/omarchy-heroes-of-the-kore-theme"><img src="https://raw.githubusercontent.com/KastKore/omarchy-heroes-of-the-kore-theme/HEAD/preview.png" width="100%" alt="Heroes of the Kore on an Omarchy desktop"></a>
 
-**[Heroes of the Kore](https://github.com/KastKore/omarchy-heroes-of-the-kore-theme)**, an Omakore Collection by Billy Legal. Four wallpapers in night blue and ember gold.
+**[Heroes of the Kore](https://github.com/KastKore/omarchy-heroes-of-the-kore-theme)**, an Omakore Collection by Billy Legal. Four wallpapers in night blue and ember gold. Now in the [Omarchy theme store](https://themes.omarchy.org/themes/heroes-of-the-kore).
 
 ```
 omarchy theme install https://github.com/KastKore/omarchy-heroes-of-the-kore-theme
